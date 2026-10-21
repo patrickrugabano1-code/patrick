@@ -1,0 +1,36 @@
+#create a function greet_user
+
+def greet(name):
+    print("hello, {name}")
+
+    greet("patrick")
+
+ #make a function_culc
+def calc(num3, num6):
+    operator=input("choose an operator: +,-,*,/")
+    if operator=="*":
+        return num3*num6
+calc(3,6)
+
+
+#function that return the length
+def greeting():
+    return "hello world"
+print("hello")
+
+
+
+
+    #a function call back itself
+def choose_again():
+    question=input("do you want to choose again: y or no").lower() 
+    if question=="y":
+        choose_again() 
+    else:
+        print("thank you")
+
+
+#the most challenge for me is calc
+#function became more easy for me and i feel comfortable to learn it 
+
+
