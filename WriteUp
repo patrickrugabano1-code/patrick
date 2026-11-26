@@ -1,0 +1,7 @@
+My first difficulty was starting the to-do list. I did not know how to store tasks,
+so I learned to use a list of dictionaries. 
+Each task has a name and if it is done or not.
+I also had trouble with loops because my program would not stop, but I learned to use break to exit. 
+I used functions to make my code shorter, like add_task and add_spend, which take a name and amount and return a message.For my freedom of choice project, 
+I made a money tracker because I wanted to know how much money I have, how much I spend, and how much is left. I used the same ideas as the to-do list, but for money. I had to research how to add numbers in a loop and how to use float for money with decimals.
+I also added a warning if I spend too much, which was my own idea.My journey was slow at first but I kept testing my code. When it had errors, I read the error and fixed one line at a time. My sources were class notes, Python docs at python.org, and W3Schools Python tutorial. In the end, both programs work and I understand lists, dictionaries, functions, if statements, and loops better now
